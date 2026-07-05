@@ -1,0 +1,20 @@
+:root {
+  /* === Colors === */
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-grey-950: #1d2026;
+  --color-grey-500: #69707d;
+  --color-grey-300: #c3cad9;
+  --color-grey-100: #e4e9f2;
+  --color-grey-50: #f6f8fd;
+  --color-orange-500: #ff7e1b;
+  --color-orange-300: #ffab6a;
+  --shadow-1: 0 1.25rem 3.125rem -1.25rem rgba(255, 126, 27, 0.25);
+  --shadow-2: 0 20px 50px -20px rgba(29, 32, 38, 0.1);
+  /* === Typography === */
+  --font-main: "Kumbh Sans", sans-serif;
+  /* === Transitions === */
+  --transition-bg-color: background-color 0.4s;
+  --transition-color: color 0.4s;
+  --transition-all: all 0.4s;
+}
